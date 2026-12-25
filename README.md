@@ -58,8 +58,8 @@ Everything here opens in your browser. Nothing to install.
 - [**XR Design Guide**](https://github.com/chhavi-gg/xr-ux-design-guide): comfort, sizes, distances and checklists
 - [**Awesome XR Toolkit**](https://github.com/chhavi-gg/awesome-xr-toolkit): checked tools and free 3D assets
 - [**WebAR Starter**](https://github.com/chhavi-gg/webar-starter): your first AR for a phone browser
-- [**Hand Tracking Playground**](https://github.com/chhavi-gg/hand-tracking-playground): draw in the air with your hand
-- [**AI From Scratch**](https://github.com/chhavi-gg/ai-from-scratch): four small Python programs that explain AI
+- [**Hand Tracking Playground**](https://github.com/chhavi-gg/hand-tracking-playground): draw in the air with both hands
+- [**AI From Scratch**](https://github.com/chhavi-gg/ai-from-scratch): four tiny AI programs to play with in your browser
 
 ## Talks 🎤
 
