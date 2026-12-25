@@ -57,7 +57,7 @@ Everything here opens in your browser. Nothing to install.
     </td>
     <td width="33%" valign="top">
       <a href="https://chhavi-gg.github.io/prompt-injection-lab/"><img src="https://raw.githubusercontent.com/chhavi-gg/prompt-injection-lab/main/docs/cover.jpg" alt="Prompt Injection Lab" /></a><br />
-      <b>Prompt Injection Lab</b><br />Hide a trick in a web page and see which defences stop it<br />
+      <b>Prompt Injection Lab</b><br />See how one email can trick an AI helper, and what stops it<br />
       <a href="https://chhavi-gg.github.io/prompt-injection-lab/">Open</a> · <a href="https://github.com/chhavi-gg/prompt-injection-lab">Code</a>
     </td>
     <td width="33%" valign="top">
