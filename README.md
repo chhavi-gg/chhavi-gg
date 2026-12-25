@@ -49,9 +49,47 @@ Everything here opens in your browser. Nothing to install.
       <a href="https://chhavi-gg.github.io/webxr-lessons/">Open</a> · <a href="https://github.com/chhavi-gg/webxr-lessons">Code</a>
     </td>
   </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://chhavi-gg.github.io/agent-memory-lab/"><img src="https://raw.githubusercontent.com/chhavi-gg/agent-memory-lab/main/docs/cover.jpg" alt="Agent Memory Lab" /></a><br />
+      <b>Agent Memory Lab</b><br />See what an AI agent forgets when its memory fills up<br />
+      <a href="https://chhavi-gg.github.io/agent-memory-lab/">Open</a> · <a href="https://github.com/chhavi-gg/agent-memory-lab">Code</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://chhavi-gg.github.io/prompt-injection-lab/"><img src="https://raw.githubusercontent.com/chhavi-gg/prompt-injection-lab/main/docs/cover.jpg" alt="Prompt Injection Lab" /></a><br />
+      <b>Prompt Injection Lab</b><br />Hide a trick in a web page and see which defences stop it<br />
+      <a href="https://chhavi-gg.github.io/prompt-injection-lab/">Open</a> · <a href="https://github.com/chhavi-gg/prompt-injection-lab">Code</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://chhavi-gg.github.io/cloud-service-finder/"><img src="https://raw.githubusercontent.com/chhavi-gg/cloud-service-finder/main/docs/cover.jpg" alt="Cloud Service Finder" /></a><br />
+      <b>Cloud Service Finder</b><br />Find the same service on AWS, Azure and Google Cloud<br />
+      <a href="https://chhavi-gg.github.io/cloud-service-finder/">Open</a> · <a href="https://github.com/chhavi-gg/cloud-service-finder">Code</a>
+    </td>
+  </tr>
 </table>
 
+## Build with AI agents and the cloud 🤖
+
+Small projects you can read in one sitting. Most run without an API key.
+
+- [**Agent From Scratch**](https://github.com/chhavi-gg/agent-from-scratch): an AI agent in plain Python: a model, some tools and a loop
+- [**Agent Patterns**](https://github.com/chhavi-gg/agent-patterns): five ways to put agents together, one short file each
+- [**MCP Server Starter**](https://github.com/chhavi-gg/mcp-server-starter): let AI apps use your own tools
+- [**RAG With Sources**](https://github.com/chhavi-gg/rag-with-sources): ask your documents a question and see the line the answer came from
+- [**Agent Evals**](https://github.com/chhavi-gg/agent-evals): test an agent like code, and see what got worse after a change
+- [**Gemini API Examples**](https://github.com/chhavi-gg/gemini-api-examples): seven small programs, from first text to tools
+- [**One App, Three Clouds**](https://github.com/chhavi-gg/one-app-three-clouds): the same small API for AWS, Azure and Google Cloud
+
 ## Learn 📚
+
+**AI and cloud**
+
+- [**Agentic AI Learning Path**](https://github.com/chhavi-gg/agentic-ai-learning-path): from your first prompt to agents you can trust
+- [**Cloud Learning Path**](https://github.com/chhavi-gg/cloud-learning-path): ten small builds on AWS, Azure or Google Cloud
+- [**Cloud AI Certifications**](https://github.com/chhavi-gg/cloud-ai-certifications): the current exams, in a sensible order
+- [**AI From Scratch**](https://github.com/chhavi-gg/ai-from-scratch): four tiny AI programs to play with in your browser
+
+**AR, VR and XR**
 
 - [**XR Developer Roadmap**](https://github.com/chhavi-gg/xr-developer-roadmap): what to learn, in what order, with a project at each step
 - [**XR Maths, Visualized**](https://github.com/chhavi-gg/xr-math-visualized): the maths behind AR and VR, in pictures
@@ -59,7 +97,6 @@ Everything here opens in your browser. Nothing to install.
 - [**Awesome XR Toolkit**](https://github.com/chhavi-gg/awesome-xr-toolkit): checked tools and free 3D assets
 - [**WebAR Starter**](https://github.com/chhavi-gg/webar-starter): your first AR for a phone browser
 - [**Hand Tracking Playground**](https://github.com/chhavi-gg/hand-tracking-playground): draw in the air with both hands
-- [**AI From Scratch**](https://github.com/chhavi-gg/ai-from-scratch): four tiny AI programs to play with in your browser
 
 ## Talks 🎤
 
