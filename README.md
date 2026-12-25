@@ -1,6 +1,10 @@
 <h1 align="center">Hi 👋, I'm Chhavi Garg</h1>
 <h3 align="center">Founder & CEO, Arexa | Founder, Bharat XR</h3>
 
+<p align="center"><a href="https://chhavi-gg.github.io/"><img src="https://raw.githubusercontent.com/chhavi-gg/chhavi-gg.github.io/main/preview.gif" alt="Projects standing up one by one on a floor of dots" width="100%" /></a></p>
+
+<p align="center"><b><a href="https://chhavi-gg.github.io/">Open my page and place a project on the floor</a></b></p>
+
 I build with AI and XR, and I teach other people to do the same. I run [Arexa](https://arexa.co), a bootstrapped AR and WebAR studio, and [Bharat XR](https://bharatxr.co), a learning community for XR and AI that I started in January 2024.
 
 ## What I do 🔭
@@ -65,6 +69,17 @@ Everything here opens in your browser. Nothing to install.
       <b>Cloud Service Finder</b><br />Find the same service on AWS, Azure and Google Cloud<br />
       <a href="https://chhavi-gg.github.io/cloud-service-finder/">Open</a> · <a href="https://github.com/chhavi-gg/cloud-service-finder">Code</a>
     </td>
+  </tr>
+</table>
+
+## Ten projects, basic to advanced 🪜
+
+Start at 1 and stop where you like. All of them run on your computer without an account or a key.
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/chhavi-gg/ten-gemini-projects"><img src="https://raw.githubusercontent.com/chhavi-gg/ten-gemini-projects/main/docs/cover.jpg" alt="Ten projects with Gemini, from explaining anything to an agent on a web page" /></a></td>
+    <td width="50%"><a href="https://github.com/chhavi-gg/ten-aws-projects"><img src="https://raw.githubusercontent.com/chhavi-gg/ten-aws-projects/main/docs/cover.jpg" alt="Ten projects on AWS, from a private share link to a help desk app" /></a></td>
   </tr>
 </table>
 
