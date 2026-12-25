@@ -38,13 +38,13 @@ Everything here opens in your browser. Nothing to install.
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://chhavi-gg.github.io/earthquake-globe-xr/"><img src="https://raw.githubusercontent.com/chhavi-gg/earthquake-globe-xr/main/docs/globe.jpg" alt="Earthquake Globe XR" /></a><br />
-      <b>Earthquake Globe XR</b><br />A live week of earthquakes on a globe<br />
-      <a href="https://chhavi-gg.github.io/earthquake-globe-xr/">Open</a> · <a href="https://github.com/chhavi-gg/earthquake-globe-xr">Code</a>
+      <a href="https://chhavi-gg.github.io/cyber-attack-globe/"><img src="https://raw.githubusercontent.com/chhavi-gg/cyber-attack-globe/main/docs/globe.jpg" alt="Cyberattacks of 2026" /></a><br />
+      <b>Cyberattacks of 2026</b><br />Click a light on the globe to see what was attacked there<br />
+      <a href="https://chhavi-gg.github.io/cyber-attack-globe/">Open</a> · <a href="https://github.com/chhavi-gg/cyber-attack-globe">Code</a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://chhavi-gg.github.io/xr-physics-sandbox/"><img src="https://raw.githubusercontent.com/chhavi-gg/xr-physics-sandbox/main/docs/hit.jpg" alt="XR Physics Sandbox" /></a><br />
-      <b>XR Physics Sandbox</b><br />Grab, throw and knock things down, even on the Moon<br />
+      <a href="https://chhavi-gg.github.io/xr-physics-sandbox/"><img src="https://raw.githubusercontent.com/chhavi-gg/xr-physics-sandbox/main/docs/tower.jpg" alt="XR Physics Sandbox" /></a><br />
+      <b>XR Physics Sandbox</b><br />A physics game in 18 small steps, on a screen or in VR<br />
       <a href="https://chhavi-gg.github.io/xr-physics-sandbox/">Open</a> · <a href="https://github.com/chhavi-gg/xr-physics-sandbox">Code</a>
     </td>
     <td width="33%" valign="top">
@@ -79,7 +79,18 @@ Start at 1 and stop where you like. All of them run on your computer without an 
 <table>
   <tr>
     <td width="50%"><a href="https://github.com/chhavi-gg/ten-gemini-projects"><img src="https://raw.githubusercontent.com/chhavi-gg/ten-gemini-projects/main/docs/cover.jpg" alt="Ten projects with Gemini, from explaining anything to an agent on a web page" /></a></td>
+    <td width="50%"><a href="https://github.com/chhavi-gg/ten-openai-projects"><img src="https://raw.githubusercontent.com/chhavi-gg/ten-openai-projects/main/docs/cover.jpg" alt="Ten projects with OpenAI, from rewriting a message to a quiz on a web page" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/chhavi-gg/ten-claude-projects"><img src="https://raw.githubusercontent.com/chhavi-gg/ten-claude-projects/main/docs/cover.jpg" alt="Ten projects with the Claude API, from a letter in plain words to a help page" /></a></td>
+    <td width="50%"><a href="https://github.com/chhavi-gg/ten-agent-projects"><img src="https://raw.githubusercontent.com/chhavi-gg/ten-agent-projects/main/docs/cover.jpg" alt="Ten projects to learn AI agents, from a guessing game to a control room" /></a></td>
+  </tr>
+  <tr>
     <td width="50%"><a href="https://github.com/chhavi-gg/ten-aws-projects"><img src="https://raw.githubusercontent.com/chhavi-gg/ten-aws-projects/main/docs/cover.jpg" alt="Ten projects on AWS, from a private share link to a help desk app" /></a></td>
+    <td width="50%"><a href="https://github.com/chhavi-gg/ten-azure-projects"><img src="https://raw.githubusercontent.com/chhavi-gg/ten-azure-projects/main/docs/cover.jpg" alt="Ten projects on Azure, from backing up a folder to a feedback app" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/chhavi-gg/ten-google-cloud-projects"><img src="https://raw.githubusercontent.com/chhavi-gg/ten-google-cloud-projects/main/docs/cover.jpg" alt="Ten projects on Google Cloud, from keeping old versions of a file to a notice board" /></a></td>
   </tr>
 </table>
 
