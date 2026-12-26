@@ -72,6 +72,17 @@ Everything here opens in your browser. Nothing to install.
   </tr>
 </table>
 
+## Learn in your browser, one step at a time 🧭
+
+Twelve small steps each. Change the code in the page and see what happens.
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://chhavi-gg.github.io/python-for-ai-step-by-step/"><img src="https://raw.githubusercontent.com/chhavi-gg/python-for-ai-step-by-step/main/docs/cover.jpg" alt="Learn Python for AI in twelve steps, from one sentence to your own helper" /></a></td>
+    <td width="50%"><a href="https://chhavi-gg.github.io/threejs-step-by-step/"><img src="https://raw.githubusercontent.com/chhavi-gg/threejs-step-by-step/main/docs/cover.jpg" alt="Learn three.js in twelve steps, from one box to a lighthouse at night" /></a></td>
+  </tr>
+</table>
+
 ## Ten projects, basic to advanced 🪜
 
 Start at 1 and stop where you like. All of them run on your computer without an account or a key.
@@ -91,6 +102,7 @@ Start at 1 and stop where you like. All of them run on your computer without an 
   </tr>
   <tr>
     <td width="50%"><a href="https://github.com/chhavi-gg/ten-google-cloud-projects"><img src="https://raw.githubusercontent.com/chhavi-gg/ten-google-cloud-projects/main/docs/cover.jpg" alt="Ten projects on Google Cloud, from keeping old versions of a file to a notice board" /></a></td>
+    <td width="50%"><a href="https://github.com/chhavi-gg/ten-webxr-projects"><img src="https://raw.githubusercontent.com/chhavi-gg/ten-webxr-projects/main/docs/cover.jpg" alt="Ten projects with WebXR, from painting a ball to a shared room" /></a></td>
   </tr>
 </table>
 
