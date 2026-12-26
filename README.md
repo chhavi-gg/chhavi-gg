@@ -79,7 +79,7 @@ Twelve small steps each. Change the code in the page and see what happens.
 <table>
   <tr>
     <td width="50%"><a href="https://chhavi-gg.github.io/python-for-ai-step-by-step/"><img src="https://raw.githubusercontent.com/chhavi-gg/python-for-ai-step-by-step/main/docs/cover.jpg" alt="Learn Python for AI in twelve steps, from one sentence to your own helper" /></a></td>
-    <td width="50%"><a href="https://chhavi-gg.github.io/threejs-step-by-step/"><img src="https://raw.githubusercontent.com/chhavi-gg/threejs-step-by-step/main/docs/cover.jpg" alt="Learn three.js in twelve steps, from one box to a lighthouse at night" /></a></td>
+    <td width="50%"><a href="https://chhavi-gg.github.io/threejs-step-by-step/"><img src="https://raw.githubusercontent.com/chhavi-gg/threejs-step-by-step/main/docs/cover.jpg" alt="Learn three.js in twelve steps, from your first shape to a galaxy and a black hole" /></a></td>
   </tr>
 </table>
 
